@@ -47,12 +47,4 @@ Data_Visualization/
 - Explore patterns and relationships in datasets.
 - Improve practical Python and data analysis skills.
 
-## 📖 Learning Source
-
-**Sheryians AI School**
-
-This repository is part of my continuous learning journey in Python, Data Analysis, and Artificial Intelligence.
-
----
-
 ⭐ Thanks for visiting my repository!
